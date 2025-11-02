@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  DigiSpace
-//
-//  Created by Yurii Mokryi on 09/10/2025.
-//
-
 import SwiftUI
 
 struct ContentView: View {
@@ -14,6 +7,17 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world! Test message!")
+            
+            Text("Hello, world! Test message!")
+
+            Button(/*@START_MENU_TOKEN@*/"Button"/*@END_MENU_TOKEN@*/) {
+                /*@START_MENU_TOKEN@*//*@PLACEHOLDER=Action@*/ /*@END_MENU_TOKEN@*/
+            }
+            List {
+                Text("First")
+                Text("Second")
+                Text("Third")
+            }
         }
         .padding()
     }
